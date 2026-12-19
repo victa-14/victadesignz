@@ -1,0 +1,46 @@
+{
+  "name": "Victa Designz",
+  "short_name": "Victa Designz",
+  "description": "Graphic design, websites, mobile apps, social media and skills training from Mukono, Uganda.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A2620",
+  "theme_color": "#0A2620",
+  "categories": [
+    "business",
+    "design",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Chat on WhatsApp",
+      "url": "https://wa.me/256742173435"
+    },
+    {
+      "name": "Training schedule",
+      "url": "./#schedule"
+    }
+  ]
+}
